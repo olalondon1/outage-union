@@ -2,6 +2,10 @@
 
 Two alerts for the same outage can inflate a monthly downtime report. This offline tool combines overlapping and touching intervals per site, including reports from different time zones.
 
+**[Try the interactive downtime calculator](https://olalondon1.github.io/outage-union/)** · Move the second alert to see which minutes overlap, then copy a link to your scenario. No installation or log upload required.
+
+[Follow Olanrewaju on GitHub](https://github.com/olalondon1) for more offline Python tools for schools and community projects.
+
 ## Try it
 
 From this folder with Python 3.10+ and no extra packages, run
